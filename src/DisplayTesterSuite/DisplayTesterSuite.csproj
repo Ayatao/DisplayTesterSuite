@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>DisplayTesterSuite</AssemblyName>
+    <RootNamespace>DisplayTesterSuite</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>2.0.0</Version>
+    <Company>Codex</Company>
+    <Product>多分辨率显示器自动化测试工具</Product>
+    <Description>Adaptive Windows display inspection and test-pattern automation utility for HD through 8K, ultrawide and portrait monitors.</Description>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+</Project>
